@@ -1,4 +1,4 @@
-package Entity;
+package stream.stream_employee;
 
 public class Employee {
     private int id;

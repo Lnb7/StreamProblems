@@ -1,8 +1,7 @@
-package Entity;
+package stream.stream_employee;
 
 import java.util.*;
 import java.util.stream.Collectors;
-import java.util.stream.Stream;
 
 public class EmployeeProblems {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package ArrayProblems;
+package stream.streamArrayProblems;
 
 import java.util.*;
 import java.util.stream.Collectors;
